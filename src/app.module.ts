@@ -5,6 +5,7 @@ import * as path from 'path';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { ReviewModule } from './review/review.module';
+import { BookModule } from './book/book.module';
 
 @Module({
   imports: [
@@ -28,6 +29,7 @@ import { ReviewModule } from './review/review.module';
       }),
     }),
     ReviewModule,
+    BookModule,
   ],
   controllers: [AppController],
   providers: [AppService],
