@@ -13,6 +13,6 @@ export const AppDataSource = new DataSource({
   database: process.env.DB_NAME || 'nestjs_db',
   entities: [path.join(__dirname, 'entities', '*.{ts,js}')],
   migrations: [path.join(__dirname, 'migrations', '*.{ts,js}')],
-  synchronize: process.env.NODE_ENV !== 'production',
+  synchronize: false,
   logging: process.env.NODE_ENV === 'development',
 });
