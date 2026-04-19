@@ -23,52 +23,37 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+## Book Review System Assignment
 
-## Project setup
+This project shows database migrations and TypeORM Query Builder joins in a NestJS application.
 
-```bash
-$ npm install
-```
+### Features completed
 
-## Compile and run the project
+- Created base tables using migrations:
+  - `users`
+  - `books`
+  - `reviews`
+- Added missing fields through additional migrations
+- Disabled TypeORM auto-sync with `synchronize: false`
+- Implemented an `INNER JOIN` query to fetch reviews with user names and book titles
+- Implemented a `LEFT JOIN` query to fetch all books with their total review count, including books without reviews
 
-```bash
-# development
-$ npm run start
+### Migration files
 
-# watch mode
-$ npm run start:dev
+- `CreateUsersTable`
+- `CreateBooksTable`
+- `CreateReviewsTable`
+- `AddEmailAndUpdatedAtToUsers`
+- `AddFieldsToBooks`
+- `AddRatingAndCommentToReviews`
 
-# production mode
-$ npm run start:prod
-```
-
-## Run tests
-
-```bash
-# unit tests
-$ npm run test
-
-# e2e tests
-$ npm run test:e2e
-
-# test coverage
-$ npm run test:cov
-```
-
-## Deployment
-
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
-
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+### Run the project
 
 ```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
-```
+npm install
+npm run migration:run
+npm run start:dev
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
 
 ## Resources
 
@@ -96,3 +81,4 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+```
